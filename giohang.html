@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Giỏ hàng</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff8f0; margin: 0; padding: 0; }
+    header { background: #ff6f61; color: white; padding: 20px; text-align: center; }
+    main { max-width: 900px; margin: 40px auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+    th { background: #ff6f61; color: white; }
+    .total { margin-top: 20px; font-size: 20px; font-weight: bold; color: #e85c50; }
+    button { background: #ff6f61; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+    button:hover { background: #e85c50; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🛒 Giỏ hàng của bạn</h1>
+  </header>
+
+  <main>
+    <table id="cartTable">
+      <thead>
+        <tr>
+          <th>Sản phẩm</th>
+          <th>Giá</th>
+          <th>Số lượng</th>
+          <th>Tổng</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Sản phẩm sẽ được thêm vào đây bằng JS -->
+      </tbody>
+    </table>
+
+    <p class="total">Tổng cộng: <span id="cartTotal">0</span> đ</p>
+    <button onclick="alert('Thanh toán thành công!')">Thanh toán</button>
+    <button onclick="window.location.href='sanpham.html'">Quay lại trang sản phẫm</button>
+  </main>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    function renderCart() {
+      const tbody = document.querySelector("#cartTable tbody");
+      tbody.innerHTML = "";
+      let total = 0;
+
+      cart.forEach((item, index) => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${item.name}</td>
+          <td>${item.price} đ</td>
+          <td>${item.quantity}</td>
+          <td>${item.price * item.quantity} đ</td>
+          <td><button onclick="removeItem(${index})">Xóa</button></td>
+        `;
+        tbody.appendChild(row);
+        total += item.price * item.quantity;
+      });
+
+      document.getElementById("cartTotal").textContent = total;
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      renderCart();
+    }
+
+    renderCart();
+  </script>
+	<script>
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  function renderCart() {
+    const tbody = document.querySelector("#cartTable tbody");
+    tbody.innerHTML = "";
+    let total = 0;
+
+    cart.forEach((item, index) => {
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${item.name}</td>
+        <td>${item.price} đ</td>
+        <td>${item.quantity}</td>
+        <td>${item.price * item.quantity} đ</td>
+        <td><button onclick="removeItem(${index})">Xóa</button></td>
+      `;
+      tbody.appendChild(row);
+      total += item.price * item.quantity;
+    });
+
+    document.getElementById("cartTotal").textContent = total;
+  }
+
+  function removeItem(index) {
+    cart.splice(index, 1);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    renderCart();
+  }
+
+  renderCart();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Trang chủ - Cửa hàng Bánh Kem</title>
+  <link href="styles/defut.css" type="text/css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #fff8f0;
+    }
+    header {
+      background: #ff6f61;
+      color: white;
+      padding: 20px;
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      text-align: center;
+    }
+    .login-link {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: white;
+      color: #ff6f61;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .login-link:hover {
+      background: #ffe9e3;
+    }
+    nav {
+      background: #ffd1c1;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff6f61;
+    }
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    h2 {
+      color: #ff6f61;
+      margin-bottom: 20px;
+    }
+    .banner img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .intro {
+      margin: 30px 0;
+      line-height: 1.8;
+    }
+    .highlight {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 30px;
+    }
+    .highlight-item {
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      margin: 15px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .cakes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 40px;
+    }
+    .cake-item {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 15px;
+      width: 250px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .cake-item img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .cake-item h3 {
+      margin: 10px 0;
+      color: #e85c50;
+    }
+    footer {
+      background: #ffd1c1;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+  <div class="logo">
+    <a href="index.html">
+      <img src="image/logo.png" alt="Logo cửa hàng" />
+    </a>
+  </div>
+  <h1>🍰 Cửa hàng Bánh Ngọt コアPhạm 🍰</h1>
+  <a href="dangnhap.html" class="login-link">Đăng nhập</a>
+	  <div class="header-icons">
+    <a href="taikhoan.html" title="Tài khoản"><i class="fa fa-user"></i></a>
+    <a href="giohang.html" title="Giỏ hàng"><i class="fa fa-shopping-cart"></i></a>
+  </div>
+</header>
+
+
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioithieu.html">Giới thiệu</a> 
+    <a href="khuyenmai.html">Khuyến mãi</a>
+    <a href="sanpham.html">Sản phẩm</a>
+    <a href="lienhe.html">Liên hệ</a>
+  </nav>
+
+  <main>
+    <div class="banner">
+      <img src="image/banner.png" alt="Banner cửa hàng bánh kem">
+    </div>
+
+    <div class="intro">
+      <h2>Chào mừng bạn đến với Cửa hàng bánh ngọt コアPhạm!</h2>
+      <p>Chúng tôi mang đến những chiếc bánh kem tươi ngon, được làm từ nguyên liệu chất lượng cao, phù hợp cho mọi dịp đặc biệt: sinh nhật, lễ cưới, kỷ niệm và nhiều hơn nữa.</p>
+    </div>
+
+    <div class="highlight">
+      <div class="highlight-item">
+        <h3>🎂 Bánh đa dạng</h3>
+        <p>Nhiều hương vị: dâu, socola, matcha, phô mai...</p>
+      </div>
+      <div class="highlight-item">
+        <h3>🚚 Giao hàng nhanh</h3>
+        <p>Miễn phí nội thành, đúng giờ, tận nơi.</p>
+      </div>
+      <div class="highlight-item">
+        <h3>💖 Chất lượng đảm bảo</h3>
+        <p>Nguyên liệu tươi sạch, an toàn cho sức khỏe.</p>
+      </div>
+    </div>
+
+    <!-- Khu vực hiển thị bánh kem -->
+    <h2>Bánh kem nổi bật</h2>
+    <div class="cakes">
+      <div class="cake-item">
+        <img src="image/banh_kem_dau.jpg" alt="Bánh kem dâu">
+        <h3>Bánh kem dâu</h3>
+        <p>Giá: 250.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/banh_kem_socola.webp" alt="Bánh kem socola">
+        <h3>Bánh kem socola</h3>
+        <p>Giá: 300.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/banh_matcha.jpg" alt="Bánh kem matcha">
+        <h3>Bánh kem matcha</h3>
+        <p>Giá: 280.000đ</p>
+      </div>
+      <!-- 6 loại bánh mới -->
+      <div class="cake-item">
+        <img src="image/banh_phomai.jpg" alt="Bánh kem phô mai">
+        <h3>Bánh kem phô mai</h3>
+        <p>Giá: 320.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/banh_soai.jpg" alt="Bánh kem soài">
+        <h3>Bánh kem </h3>
+        <p>Giá: 280.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/Banh_cam.jpg" alt="Bánh kem cam">
+        <h3>Bánh kem cam</h3>
+        <p>Giá: 270.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/banh_kem_canh_day.jpeg" alt="Bánh kem chanh dây">
+        <h3>Bánh kem chanh dây</h3>
+        <p>Giá: 290.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/banh_tiramisu.jpg" alt="Bánh kem tiramisu">
+        <h3>Bánh kem tiramisu</h3>
+        <p>Giá: 350.000đ</p>
+      </div>
+      <div class="cake-item">
+        <img src="image/banh_caramel.png" alt="Bánh kem caramel">
+        <h3>Bánh kem caramel</h3>
+        <p>Giá: 300.000đ</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy;T25TKDH2 Phạm Hoàng Đăng Khoa</p>
+	  <div id="visitor-counter" style="margin-top:20px; font-size:20px; color:#ff6f61;">
+    Lượt truy cập của bạn: <span id="count">0</span>
+  </div>
+
+  <script>
+    // Lấy số lượt truy cập từ localStorage (chỉ trên máy của người dùng)
+    let count = localStorage.getItem("visitCount");
+
+    if (!count) {
+      count = 1;
+    } else {
+      count = parseInt(count) + 1;
+    }
+
+    localStorage.setItem("visitCount", count);
+
+    // Hiển thị số lượt truy cập
+    document.getElementById("count").textContent = count;
+  </script>
+  </footer>
+	<!-- Bong bóng Chatbot -->
+<!-- Bong bóng Chatbot -->
+<div id="chatbot-bubble" onclick="toggleChat()">💬</div>
+
+<!-- Khung Chatbot -->
+<div id="chatbot-box">
+  <div id="chatbot-header">🤖 Chatbot hỗ trợ khách hàng</div>
+  <div id="chatbot-body"></div>
+  <div id="chatbot-input-area">
+    <input type="text" id="chatbot-input" placeholder="Nhập tin nhắn..." onkeypress="handleKey(event)">
+    <button id="chatbot-send" onclick="sendMessage()">Gửi</button>
+  </div>
+</div>
+
+<style>
+  #chatbot-bubble {
+    position: fixed; bottom: 25px; right: 25px;
+    background: #ff6f61; color: white; font-size: 24px;
+    padding: 15px; border-radius: 50%; cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  }
+  #chatbot-box {
+    display: none; position: fixed; bottom: 90px; right: 25px;
+    width: 320px; background: #fff; border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  #chatbot-header {
+    background: linear-gradient(90deg, #ff6f61, #ffd1c1);
+    color: white; padding: 12px; font-weight: bold; text-align: center;
+  }
+  #chatbot-body {
+    padding: 10px; height: 200px; overflow-y: auto;
+    background: #fff8f0; font-size: 14px;
+  }
+  .message { margin: 8px 0; padding: 8px 12px; border-radius: 10px; max-width: 80%; }
+  .bot { background: #ffd1c1; color: #333; }
+  .user { background: #ff6f61; color: white; margin-left: auto; }
+  #chatbot-input-area { display: flex; border-top: 1px solid #ddd; }
+  #chatbot-input { flex: 1; border: none; padding: 10px; font-size: 14px; outline: none; }
+  #chatbot-send { background: #ff6f61; color: white; border: none; padding: 10px 15px; cursor: pointer; font-weight: bold; }
+  #chatbot-send:hover { background: #e85c50; }
+</style>
+
+<script>
+  function toggleChat() {
+    const box = document.getElementById('chatbot-box');
+    box.style.display = box.style.display === 'block' ? 'none' : 'block';
+  }
+
+  function handleKey(event) {
+    if (event.key === "Enter") sendMessage();
+  }
+
+  function sendMessage() {
+    const input = document.getElementById('chatbot-input');
+    const body = document.getElementById('chatbot-body');
+    const text = input.value.trim();
+    if (!text) return;
+
+    // Tin nhắn người dùng
+    const userMsg = document.createElement("div");
+    userMsg.className = "message user";
+    userMsg.textContent = text;
+    body.appendChild(userMsg);
+
+    // Phản hồi bot
+    const botMsg = document.createElement("div");
+    botMsg.className = "message bot";
+    botMsg.textContent = getBotResponse(text);
+    body.appendChild(botMsg);
+
+    body.scrollTop = body.scrollHeight;
+    input.value = "";
+  }
+
+  function getBotResponse(input) {
+    input = input.toLowerCase();
+
+    if (input.includes("bánh")) {
+      return "🍰 Bên tôi có rất nhiều loại bánh kem như bánh kem trái cây, bánh kem nhập khẩu... Bạn có thể nói ra hương vị bạn muốn để tôi gợi ý loại phù hợp.";
+    } else if (input.includes("giá")) {
+      return "💰 Giá bánh dao động từ 250.000đ đến 350.000đ tuỳ loại.";
+    } else if (input.includes("khuyến mãi")) {
+      return "🎉 Hiện tại cửa hàng giảm giá 20% cho đơn hàng online.";
+    } else if (input.includes("xin chào") || input.includes("hi")) {
+      return "👋 Xin chào quý khách! Tôi là chatbot hỗ trợ, bạn cần gì?";
+    } else if (input.includes("trái cây")) {
+      return "🍓 Một lựa chọn tuyệt vời giữa vị ngọt tự nhiên và vị béo ngậy của kem. Bạn thích trái cây có vị gì?";
+    } else if (input.includes("vị ngọt")) {
+      return "🍊 Bạn có thể chọn bánh kem dâu hoặc cam, đều có vị ngọt tự nhiên và không quá chua.";
+    } else if (input.includes("chua chua ngọt ngọt")) {
+      return "🍋 Bên mình có nhiều loại bánh trái cây chua chua ngọt ngọt như bánh chanh dây và bánh kem xoài. Bạn thích loại nào?";
+    } else if (input.includes("hàng nhập khẩu")) {
+      return "🌍 Bánh nhập khẩu thường mang đặc trưng của từng quốc gia, ví dụ: matcha (Nhật), phô mai, socola, caramel, tiramisu... Bạn có thể vào trang sản phẩm để xem chi tiết.";
+    } else {
+      // Trường hợp mặc định khi không khớp từ khóa nào
+
+      return "🤔 Xin lỗi, tôi chưa hiểu ý bạn. Vui lòng thử lại hoặc liên hệ nhân viên để được hỗ trợ.";
+    }
+  }
+</script>
+
+
+	<button onclick="scrollToTop()" id="scrollTopBtn">⬆ Lên đầu trang</button>
+
+<style>
+  #scrollTopBtn {
+    display: none; /* Ẩn mặc định */
+    position: fixed;
+    bottom: 30px;   /* cách mép dưới 30px */
+    left: 30px;     /* nằm bên trái */
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: #ff6f61;
+    color: white;
+    cursor: pointer;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    transition: background 0.3s;
+  }
+  #scrollTopBtn:hover {
+    background-color: #e85c50;
+  }
+</style>
+
+<script>
+  // Hiển thị nút khi cuộn xuống
+  window.onscroll = function() {
+    const btn = document.getElementById("scrollTopBtn");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+
+  // Hàm cuộn lên đầu trang
+  function scrollToTop() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+</script>
+<script>
+    function toggleChat() {
+      const box = document.getElementById("chatbot-box");
+      box.style.display = box.style.display === "block" ? "none" : "block";
+    }
+
+    function handleKey(event) {
+      if (event.key === "Enter") {
+        sendMessage();
+      }
+    }
+
+    function sendMessage() {
+      const input = document.getElementById("chatbot-input");
+      const body = document.getElementById("chatbot-body");
+      const text = input.value.trim();
+      if (!text) return;
+
+      body.innerHTML += `<div class="user-msg">${text}</div>`;
+
+</body>
+</html>

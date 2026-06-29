@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Giới thiệu - Cửa hàng Bánh Kem</title>
+  <link href="styles/defut.css" type="text/css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #fff8f0;
+    }
+    header {
+      background: #ff6f61;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #ffd1c1;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff6f61;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      line-height: 1.8;
+    }
+    h2 {
+      color: #ff6f61;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .about-section {
+      margin-bottom: 30px;
+    }
+    .about-section h3 {
+      color: #e85c50;
+      margin-bottom: 10px;
+    }
+    footer {
+      background: #ffd1c1;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+	  <div class="logo">
+    <a href="index.html">
+      <img src="image/logo.png" alt="Logo cửa hàng" />
+    </a>
+  </div>
+    <h1>✨ Giới thiệu về chúng tôi ✨</h1>
+    
+  </header>
+<nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioithieu.html">Giới thiệu</a> 
+    <a href="khuyenmai.html">Khuyến mãi</a>
+    <a href="sanpham.html">Sản phẩm</a>
+    <a href="lienhe.html">Liên hệ</a>
+  </nav>
+  <main>
+    <h2>Cửa hàng Bánh Kem Ngọt Ngào</h2>
+
+    <div class="about-section">
+      <h3>🌸 Lịch sử hình thành</h3>
+      <p>Cửa hàng Bánh Kem Ngọt Ngào được thành lập từ năm 2015 với mong muốn mang đến những chiếc bánh kem tươi ngon, chất lượng và đầy sáng tạo cho mọi dịp đặc biệt của bạn.</p>
+    </div>
+
+    <div class="about-section">
+      <h3>🎂 Sứ mệnh</h3>
+      <p>Chúng tôi luôn đặt chất lượng và sự hài lòng của khách hàng lên hàng đầu. Mỗi chiếc bánh đều được làm từ nguyên liệu tươi sạch, đảm bảo an toàn và hương vị tuyệt hảo.</p>
+    </div>
+
+    <div class="about-section">
+      <h3>💖 Giá trị</h3>
+      <ul>
+        <li>Sáng tạo trong từng mẫu bánh</li>
+        <li>Tận tâm với khách hàng</li>
+        <li>Chất lượng vượt trội</li>
+        <li>Giao hàng nhanh chóng, đúng hẹn</li>
+      </ul>
+    </div>
+
+    <div class="about-section">
+      <h3>🏆 Thành tựu</h3>
+      <p>Trong suốt hơn 10 năm hoạt động, chúng tôi đã phục vụ hàng ngàn khách hàng, đồng hành cùng nhiều sự kiện lớn nhỏ và nhận được nhiều phản hồi tích cực.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy;T25TKDH2 Phạm Hoàng Đăng Khoa</p>
+	  <div id="visitor-counter" style="margin-top:20px; font-size:20px; color:#ff6f61;">
+    Lượt truy cập của bạn: <span id="count">0</span>
+  </div>
+
+  <script>
+    // Lấy số lượt truy cập từ localStorage (chỉ trên máy của người dùng)
+    let count = localStorage.getItem("visitCount");
+
+    if (!count) {
+      count = 1;
+    } else {
+      count = parseInt(count) + 1;
+    }
+
+    localStorage.setItem("visitCount", count);
+
+    // Hiển thị số lượt truy cập
+    document.getElementById("count").textContent = count;
+  </script>
+  </footer>
+<!-- Bong bóng Chatbot -->
+<div id="chatbot-bubble" onclick="toggleChat()">💬</div>
+
+<!-- Khung Chatbot -->
+<div id="chatbot-box">
+  <div id="chatbot-header">🤖 Chatbot hỗ trợ khách hàng</div>
+  <div id="chatbot-body"></div>
+  <div id="chatbot-input-area">
+    <input type="text" id="chatbot-input" placeholder="Nhập tin nhắn..." onkeypress="handleKey(event)">
+    <button id="chatbot-send" onclick="sendMessage()">Gửi</button>
+  </div>
+</div>
+
+<style>
+  #chatbot-bubble {
+    position: fixed; bottom: 25px; right: 25px;
+    background: #ff6f61; color: white; font-size: 24px;
+    padding: 15px; border-radius: 50%; cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+  }
+  #chatbot-box {
+    display: none; position: fixed; bottom: 90px; right: 25px;
+    width: 320px; background: #fff; border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  #chatbot-header {
+    background: linear-gradient(90deg, #ff6f61, #ffd1c1);
+    color: white; padding: 12px; font-weight: bold; text-align: center;
+  }
+  #chatbot-body {
+    padding: 10px; height: 200px; overflow-y: auto;
+    background: #fff8f0; font-size: 14px;
+  }
+  .message { margin: 8px 0; padding: 8px 12px; border-radius: 10px; max-width: 80%; }
+  .bot { background: #ffd1c1; color: #333; }
+  .user { background: #ff6f61; color: white; margin-left: auto; }
+  #chatbot-input-area { display: flex; border-top: 1px solid #ddd; }
+  #chatbot-input { flex: 1; border: none; padding: 10px; font-size: 14px; outline: none; }
+  #chatbot-send { background: #ff6f61; color: white; border: none; padding: 10px 15px; cursor: pointer; font-weight: bold; }
+  #chatbot-send:hover { background: #e85c50; }
+</style>
+
+<script>
+  function toggleChat() {
+    const box = document.getElementById('chatbot-box');
+    box.style.display = box.style.display === 'block' ? 'none' : 'block';
+  }
+
+  function handleKey(event) {
+    if (event.key === "Enter") sendMessage();
+  }
+
+  function sendMessage() {
+    const input = document.getElementById('chatbot-input');
+    const body = document.getElementById('chatbot-body');
+    const text = input.value.trim();
+    if (!text) return;
+
+    // Tin nhắn người dùng
+    const userMsg = document.createElement("div");
+    userMsg.className = "message user";
+    userMsg.textContent = text;
+    body.appendChild(userMsg);
+
+    // Phản hồi bot
+    const botMsg = document.createElement("div");
+    botMsg.className = "message bot";
+    botMsg.textContent = getBotResponse(text);
+    body.appendChild(botMsg);
+
+    body.scrollTop = body.scrollHeight;
+    input.value = "";
+  }
+
+  function getBotResponse(input) {
+    input = input.toLowerCase();
+
+    if (input.includes("bánh")) {
+      return "🍰 Bên tôi có rất nhiều loại bánh kem như bánh kem trái cây, bánh kem nhập khẩu... Bạn có thể nói ra hương vị bạn muốn để tôi gợi ý loại phù hợp.";
+    } else if (input.includes("giá")) {
+      return "💰 Giá bánh dao động từ 250.000đ đến 350.000đ tuỳ loại.";
+    } else if (input.includes("khuyến mãi")) {
+      return "🎉 Hiện tại cửa hàng giảm giá 20% cho đơn hàng online.";
+    } else if (input.includes("xin chào") || input.includes("hi")) {
+      return "👋 Xin chào quý khách! Tôi là chatbot hỗ trợ, bạn cần gì?";
+    } else if (input.includes("trái cây")) {
+      return "🍓 Một lựa chọn tuyệt vời giữa vị ngọt tự nhiên và vị béo ngậy của kem. Bạn thích trái cây có vị gì?";
+    } else if (input.includes("vị ngọt")) {
+      return "🍊 Bạn có thể chọn bánh kem dâu hoặc cam, đều có vị ngọt tự nhiên và không quá chua.";
+    } else if (input.includes("chua chua ngọt ngọt")) {
+      return "🍋 Bên mình có nhiều loại bánh trái cây chua chua ngọt ngọt như bánh chanh dây và bánh kem xoài. Bạn thích loại nào?";
+    } else if (input.includes("hàng nhập khẩu")) {
+      return "🌍 Bánh nhập khẩu thường mang đặc trưng của từng quốc gia, ví dụ: matcha (Nhật), phô mai, socola, caramel, tiramisu... Bạn có thể vào trang sản phẩm để xem chi tiết.";
+    } else {
+      // Trường hợp mặc định khi không khớp từ khóa nào
+
+      return "🤔 Xin lỗi, tôi chưa hiểu ý bạn. Vui lòng thử lại hoặc liên hệ nhân viên để được hỗ trợ.";
+    }
+  }
+</script>
+
+<button onclick="scrollToTop()" id="scrollTopBtn">⬆ Lên đầu trang</button>
+
+<style>
+  #scrollTopBtn {
+    display: none; /* Ẩn mặc định */
+    position: fixed;
+    bottom: 30px;   /* cách mép dưới 30px */
+    left: 30px;     /* nằm bên trái */
+    z-index: 99;
+    border: none;
+    outline: none;
+    background-color: #ff6f61;
+    color: white;
+    cursor: pointer;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    transition: background 0.3s;
+  }
+  #scrollTopBtn:hover {
+    background-color: #e85c50;
+  }
+</style>
+
+<script>
+  // Hiển thị nút khi cuộn xuống
+  window.onscroll = function() {
+    const btn = document.getElementById("scrollTopBtn");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+
+  // Hàm cuộn lên đầu trang
+  function scrollToTop() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+</script>
+<script>
+    function toggleChat() {
+      const box = document.getElementById("chatbot-box");
+      box.style.display = box.style.display === "block" ? "none" : "block";
+    }
+
+    function handleKey(event) {
+      if (event.key === "Enter") {
+        sendMessage();
+      }
+    }
+
+    function sendMessage() {
+      const input = document.getElementById("chatbot-input");
+      const body = document.getElementById("chatbot-body");
+      const text = input.value.trim();
+      if (!text) return;
+
+      body.innerHTML += `<div class="user-msg">${text}</div>`;
+
+</body>
+</html>

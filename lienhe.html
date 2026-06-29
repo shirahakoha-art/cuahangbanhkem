@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Liên hệ - Cửa hàng Bánh Ngọt コアPhạm</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff8f0; margin: 0; padding: 0; }
+    header { background: #ff6f61; padding: 15px; text-align: center; color: white; }
+    nav { background: #ffd1c1; padding: 12px; text-align: center; }
+    nav a { color: #333; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    nav a:hover { color: #ff6f61; }
+    .contact-container {
+      max-width: 800px; margin: 40px auto; background: #fff;
+      padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 { text-align: center; color: #ff6f61; margin-bottom: 10px; }
+    p { text-align: center; color: #555; }
+    form { margin-top: 20px; }
+    label { display: block; margin-bottom: 8px; font-weight: bold; color: #333; }
+    input, textarea {
+      width: 100%; padding: 12px; margin-bottom: 15px;
+      border: 1px solid #ddd; border-radius: 8px; font-size: 14px;
+    }
+    button {
+      background: #ff6f61; color: white; border: none;
+      padding: 12px 20px; border-radius: 8px; cursor: pointer;
+      font-size: 16px; font-weight: bold; width: 100%;
+    }
+    button:hover { background: #e85c50; }
+    .contact-info { margin-top: 30px; text-align: center; color: #333; }
+    .contact-info p { margin: 5px 0; }
+    footer { background: #ffd1c1; text-align: center; padding: 15px; margin-top: 20px; }
+    .error { color: red; font-size: 14px; margin-bottom: 10px; }
+    .success { color: green; font-size: 16px; text-align: center; margin-top: 15px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Liên hệ với Cửa hàng Bánh Ngọt コアPhạm</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Trang chủ</a>
+    <a href="gioithieu.html">Giới thiệu</a>
+    <a href="khuyenmai.html">Khuyến mãi</a>
+    <a href="sanpham.html">Sản phẩm</a>
+    <a href="lienhe.html">Liên hệ</a>
+  </nav>
+
+  <div class="contact-container">
+    <h1>📩 Gửi lời nhắn cho chúng tôi</h1>
+    <p>Chúng tôi sẽ phản hồi trong vòng 24h qua email hoặc điện thoại.</p>
+
+    <form id="contactForm" onsubmit="submitForm(event)">
+      <div class="error" id="errorMsg"></div>
+
+      <label for="name">Tên của bạn</label>
+      <input type="text" id="name" name="name" placeholder="Nhập tên...">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Nhập email...">
+
+      <label for="message">Nội dung</label>
+      <textarea id="message" name="message" rows="5" placeholder="Nhập nội dung..."></textarea>
+
+      <button type="submit">Gửi liên hệ</button>
+    </form>
+
+    <div class="success" id="successMsg"></div>
+
+    <div class="contact-info">
+      <h2>📞 Thông tin liên hệ trực tiếp</h2>
+      <p>📍 Địa chỉ: 1A, Trần Phú, TP.HCM</p>
+      <p>📞 Điện thoại: 0327001204</p>
+      <p>✉️ Email: shiraha.koha@gmail.com</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy;T25TKDH2 Phạm Hoàng Đăng Khoa</p>
+  </footer>
+
+  <script>
+    function submitForm(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const errorMsg = document.getElementById("errorMsg");
+      const successMsg = document.getElementById("successMsg");
+
+      errorMsg.textContent = "";
+      successMsg.textContent = "";
+
+      if (!name || !email || !message) {
+        errorMsg.textContent = "⚠️ Vui lòng nhập đầy đủ thông tin trước khi gửi.";
+        return;
+      }
+
+      // Nếu nhập đủ thông tin
+      successMsg.textContent = "✅ Cảm ơn bạn đã liên hệ! Chúng tôi sẽ phản hồi sớm nhất.";
+      document.getElementById("contactForm").reset();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Bánh kem caramel - Chi tiết sản phẩm</title>
+  <link href="styles/defut.css" type="text/css" rel="stylesheet">
+  <style>
+    body { font-family: Arial, sans-serif; background: #fff8f0; margin: 0; padding: 0; }
+    header { background: #ff6f61; color: white; padding: 20px; text-align: center; }
+    main { 
+      max-width: 900px; 
+      margin: 40px auto; 
+      background: white; 
+      padding: 30px; 
+      border-radius: 10px; 
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: flex-start;
+      gap: 30px;
+    }
+    .product-image { flex: 1; }
+    .product-image img { width: 100%; border-radius: 10px; }
+    .product-info { 
+      flex: 1.2; 
+      display: flex; 
+      flex-direction: column; 
+    }
+    h2 { color: #ff6f61; margin-top: 0; }
+    .actions { 
+      margin-top: auto; /* đẩy cụm này xuống cuối cùng */
+    }
+    .price { 
+      font-size: 20px; 
+      font-weight: bold; 
+      color: #e85c50; 
+      margin: 20px 0 10px; 
+    }
+    .buttons { margin-top: 10px; }
+    button { 
+      background: #ff6f61; 
+      color: white; 
+      border: none; 
+      padding: 12px 20px; 
+      border-radius: 5px; 
+      cursor: pointer; 
+      font-size: 16px; 
+      margin-right: 10px; 
+    }
+    button:hover { background: #e85c50; }
+    footer { background: #ffd1c1; text-align: center; padding: 15px; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍮 Bánh kem caramel 🍰</h1>
+  </header>
+
+  <main>
+    <div class="product-image">
+      <img src="image/banh_caramel.png" alt="Bánh kem caramel">
+    </div>
+
+    <div class="product-info">
+      <h2>Bánh kem caramel</h2>
+      <p>
+       Bánh kem caramel là một món tráng miệng ngọt ngào, mềm mịn với lớp kem béo ngậy kết hợp cùng vị caramel vàng óng, thơm lừng. Khi thưởng thức, bạn sẽ cảm nhận được sự hòa quyện giữa vị ngọt dịu của kem, chút đắng nhẹ của caramel và hương thơm đặc trưng, tạo nên cảm giác vừa sang trọng vừa gần gũi. Đây là lựa chọn hoàn hảo cho những ai yêu thích sự tinh tế trong từng miếng bánh.
+      </p>
+
+      <!-- Cụm giá + nút nằm dưới cùng -->
+      <div class="actions">
+        <p class="price">Giá: 300.000đ</p>
+        <div class="buttons">
+          <button onclick="addToCart('Bánh kem caramel', 300000)">Thêm vào giỏ hàng</button>
+
+<script>
+  function addToCart(name, price) {
+    // Lấy giỏ hàng từ localStorage
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    // Kiểm tra sản phẩm đã có chưa
+    let existing = cart.find(item => item.name === name);
+    if (existing) {
+      existing.quantity += 1;
+    } else {
+      cart.push({ name: name, price: price, quantity: 1 });
+    }
+
+    // Lưu lại giỏ hàng
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    // Chuyển sang trang giỏ hàng
+    window.location.href = "giohang.html";
+  }
+</script>
+
+          <button onclick="window.location.href='sanpham.html'">Quay lại trang sản phẩm</button>
+        </div>
+      </div>
+    </div>
+</main>
+
+  <footer>
+    <p>&copy;T25TKDH2 Phạm Hoàng Đăng Khoa</p>
+  </footer>
+</body>
+</html>
+
+
+

@@ -1,0 +1,123 @@
+header {
+  background: #ff6f61;
+  color: white;
+  padding: 20px;
+  position: relative;
+  text-align: center;
+}
+
+.logo {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+}
+
+.logo img {
+  height: 80px; /* logo to hơn */
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: scale(2); /* hiệu ứng phóng to nhẹ khi rê chuột */
+}
+
+header h1 {
+  margin: 0;
+}
+.cake-item img {
+  width: 100%;
+  height: 200px;          /* đặt chiều cao cố định */
+  object-fit: cover;      /* cắt ảnh vừa khung, không méo */
+  border-radius: 8px;
+}
+.product {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 15px;
+  width: 250px;
+  height: 350px;              /* khung sản phẩm cố định */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.product img {
+  width: 100%;
+  height: 200px;              /* chiều cao ảnh đồng đều */
+  object-fit: cover;          /* cắt ảnh vừa khung, không méo */
+  border-radius: 8px 8px 0 0;
+}
+.banner-text {
+  text-align: center;
+}
+
+.banner-text h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+}
+
+.banner-img {
+  margin-top: 15px;
+  width: 80%;          /* ảnh chiếm 80% chiều ngang */
+  max-width: 600px;    /* giới hạn kích thước tối đa */
+  border-radius: 10px; /* bo góc mềm mại */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.header-icons {
+  position: absolute;
+  top: 100px;
+  right: 50px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.header-icons a {
+  color: white;
+  font-size: 26px;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.header-icons a:hover {
+  color: #ffe9e3;
+}
+.product {
+  width: 250px; /* hoặc kích thước bạn muốn */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px;
+  background: #fff;
+  text-align: center;
+  overflow: hidden; /* giữ nội dung trong khung */
+}
+
+.product .detail {
+  display: none;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+.product-info {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column; /* sắp xếp theo cột */
+}
+
+.actions {
+  margin-top: auto; /* đẩy cụm này xuống đáy khung */
+}
+
+.product-image img {
+  width: 100%;
+  max-width: 300px; /* ảnh không vượt quá 300px */
+  border-radius: 10px;
+}
